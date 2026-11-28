@@ -1,0 +1,6 @@
+Avots: UCI Machine Learning Repository
+Saite: https://archive.ics.uci.edu/dataset/601/ai4i+2020+predictive+maintenance+dataset
+Lejupielādes datums: 2026-11-28
+Licences: Creative Commons Attribution 4.0 International (CC BY 4.0)
+
+Apraksts: AI4I 2020 Predictive Maintenance Dataset - sintētiski ģenerēti, bet reālistiski iekārtu sensora dati ar mašīnu atteices informāciju.
